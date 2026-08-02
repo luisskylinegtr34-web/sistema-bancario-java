@@ -1,0 +1,3 @@
+Ana - saldo: 500
+Bruno - saldo: -100
+carlo - saldo: 400
