@@ -28,3 +28,8 @@ bin/
 
 ### Mac OS ###
 .DS_Store
+### Pasta de configuração da IDE ###
+.idea/
+
+### Variáveis de ambiente ###
+.env
